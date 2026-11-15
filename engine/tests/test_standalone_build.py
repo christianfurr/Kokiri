@@ -56,7 +56,7 @@ print('isolated ready and damaged-tool gates passed')
     def test_public_staged_rebuild_cli_contract(self):
         with tempfile.TemporaryDirectory() as directory:
             root=Path(directory);original=root/'Original.app';output=root/'Candidate.app';work=root/'owned-work'
-            with patch.object(build,'update_runtime') as rebuild:
+            with patch.object(build,'update_runtime') as rebuild,patch.object(build.sys,'version_info',(3,14,0)):
                 build.main(['--rebuild',str(original),'--out',str(output),'--work',str(work),'--jobs','1'])
             rebuild.assert_called_once_with(original,work,out=output,shared=None,learned_caches=[])
             self.assertEqual(build.shader_jobs(),1)
