@@ -1,5 +1,7 @@
 # Decisions
 
+- 2026-11-15: The scoped human preview uses the compiled private entry in the existing bare `Contents/MacOS/KokiriGame`, with human ownership from the first slot acquisition, no agent lease/timer/control authorization, and a clean external parent environment before constructors. A preview-marked bundle rejects the ordinary shared-default launch path. Preserve private progress and separate pre-sign renderer identity from the final signed main; real isolation and native visual/input acceptance remain required.
+
 - 2026-11-15: The user approved a forest-to-cream project website with an interactive HUD preview and GitHub Pages hosting. Keep it static, identify illustrative HUD data and earlier gameplay captures, and link to verified source/setup information. The website does not host the catalog API or game files.
 
 - 2026-11-15: The user chose Kokiri and authorized a standalone repository, not a GitHub fork. Preserve MacNativeGames and third-party notices and credit the source lineage.
