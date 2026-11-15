@@ -8,6 +8,7 @@ New independent repository. Source integration and product verification are in p
 
 - `.cairn/features/2026-11-15-kokiri-foundation/PRD.md`: accepted project scope and verification gates.
 - `.cairn/DECISIONS.md`: product/runtime boundaries and attribution decisions.
+- `.cairn/features/2026-11-15-agent-workbench/PRD.md` and `docs/development-workbench.md`: disposable agent sessions, credited transactional save editing and typed development controls; actual packaged-runtime isolation and host adoption remain acceptance gates.
 - `LICENSE`: MIT terms preserving upstream copyright.
 - `engine/`: pinned public native runtime, reviewed ownership/mesh/NS2 transfer fixes, standalone build entry. External source-built shader tools use serviced NativeAOT 10.0.14; copied-profile gameplay verification is in progress.
 - `engine/docs/kokiri-startup.md`: original logo startup presentation, real phase/readiness rules and offscreen native view validation.
